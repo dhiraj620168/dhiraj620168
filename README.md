@@ -1,4 +1,4 @@
-# Hi, I'm Dhiraj Kumar 👋
+# ![Hi, I'm Dhiraj Kumar](./assets/dhiraj-kumar.svg)
 
 **Full-stack developer · MERN stack · Generative AI**
 
@@ -24,9 +24,11 @@ I built a command-line app to create, edit, and delete profiles. Users can searc
 
 | Area | Technologies |
 | --- | --- |
-| Languages | JavaScript, Python, SQL |
-| Frontend | React, Redux Toolkit, Tailwind CSS, HTML, CSS |
-| Backend | Node.js, Express, REST APIs, JWT |
-| Databases | MongoDB, GridFS, SQLite |
-| Generative AI | OpenRouter, GPT-4o mini, Google Gemini API |
-| Tools & deployment | Git, GitHub, Postman, Vite, Render |
+| **Languages** | ![JavaScript](./assets/skills/javascript.svg) ![Python](./assets/skills/python.svg) ![SQL](./assets/skills/sql.svg) |
+| **Frontend** | ![React](./assets/skills/react.svg) ![Redux Toolkit](./assets/skills/redux.svg) ![Tailwind CSS](./assets/skills/tailwindcss.svg) ![HTML](./assets/skills/html5.svg) ![CSS](./assets/skills/css.svg) |
+| **Backend** | ![Node.js](./assets/skills/nodejs.svg) ![Express](./assets/skills/express.svg) ![REST APIs](./assets/skills/rest.svg) ![JWT](./assets/skills/jwt.svg) ![Multer](./assets/skills/multer.svg) |
+| **Databases & data** | ![MongoDB](./assets/skills/mongodb.svg) ![GridFS](./assets/skills/gridfs.svg) ![SQLite](./assets/skills/sqlite.svg) ![JSON](./assets/skills/json.svg) |
+| **Generative AI** | ![OpenRouter](./assets/skills/openrouter.svg) ![GPT-4o mini](./assets/skills/gpt.svg) ![Google Gemini API](./assets/skills/gemini.svg) |
+| **PDF tools** | ![PDF.js](./assets/skills/pdfjs.svg) ![jsPDF](./assets/skills/jspdf.svg) |
+| **Development** | ![VS Code](./assets/skills/vscode.svg) ![Postman](./assets/skills/postman.svg) ![Vite](./assets/skills/vitejs.svg) ![Jupyter](./assets/skills/jupyter.svg) ![Google Colab](./assets/skills/googlecolab.svg) |
+| **Git & deployment** | ![Git](./assets/skills/git.svg) ![GitHub](./assets/skills/github.svg) ![CI/CD](./assets/skills/cicd.svg) ![Render](./assets/skills/render.svg) |
